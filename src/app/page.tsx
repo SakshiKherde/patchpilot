@@ -99,22 +99,14 @@ export default function PatchPilot() {
           </div>
           <span className="text-sm font-bold text-gray-100 tracking-tight">PatchPilot</span>
           <span className="hidden sm:block text-xs text-gray-600 border-l border-surface-3 pl-2.5 ml-1">
-            AI Migration Agent
+            Security Patch Agent
           </span>
         </div>
         <div className="flex items-center gap-3 text-xs text-gray-500">
           <span className="hidden md:flex items-center gap-1.5">
-            <span className="w-1.5 h-1.5 rounded-full bg-accent-blue" />
-            Powered by Exa Search
+            <span className="w-1.5 h-1.5 rounded-full bg-accent-red animate-pulse" />
+            Live CVE &amp; advisory search
           </span>
-          <a
-            href="https://exa.ai"
-            target="_blank"
-            rel="noopener noreferrer"
-            className="text-gray-500 hover:text-gray-300 transition-colors"
-          >
-            exa.ai
-          </a>
         </div>
       </header>
 
@@ -147,35 +139,35 @@ function HeroContent() {
   return (
     <div className="flex flex-col items-center justify-center flex-1 px-8 py-16 text-center space-y-8">
       {/* Badge */}
-      <div className="inline-flex items-center gap-2 text-xs text-accent-blue bg-accent-blue/10 border border-accent-blue/30 px-3 py-1.5 rounded-full">
-        <Zap size={11} />
-        Live docs retrieval for coding agents
+      <div className="inline-flex items-center gap-2 text-xs text-accent-red bg-accent-red/10 border border-accent-red/30 px-3 py-1.5 rounded-full">
+        <ShieldCheck size={11} />
+        Searches live CVEs, advisories, and security patch notes
       </div>
 
       {/* Headline */}
       <div className="space-y-3 max-w-lg">
         <h1 className="text-3xl font-bold text-gray-100 tracking-tight leading-tight">
-          Your AI coding agent
+          Stale code is a
           <br />
-          needs live docs.
+          security risk.
         </h1>
         <p className="text-gray-400 text-base leading-relaxed">
-          PatchPilot uses{' '}
-          <span className="text-accent-blue font-medium">Exa</span> to migrate stale code with
-          evidence from current docs, changelogs, and real implementation examples.
+          When a CVE drops or a security API is deprecated, AI tools give you the old vulnerable pattern.
+          PatchPilot searches live advisories, patch notes, and secure coding references to give you a
+          verified fix — with every change cited.
         </p>
       </div>
 
       {/* Feature grid */}
       <div className="grid grid-cols-2 gap-3 max-w-md w-full">
         {[
-          { icon: <Search size={14} />, label: 'Live retrieval', desc: '5 parallel Exa searches across docs, GitHub, changelogs' },
-          { icon: <FileCode2 size={14} />, label: 'Source-backed patch', desc: 'Every code change cited to official documentation' },
-          { icon: <ShieldCheck size={14} />, label: 'Confidence scoring', desc: 'Credibility-weighted score from 0–100' },
-          { icon: <Zap size={14} />, label: 'Agentic workflow', desc: 'Retrieval → reasoning → code transformation → verification' },
+          { icon: <Search size={14} />, label: 'Live advisory search', desc: 'Searches CVE databases, GitHub Security Advisories, and official patch notes' },
+          { icon: <FileCode2 size={14} />, label: 'Evidence-backed patch', desc: 'Every code change traced to a security advisory or official docs' },
+          { icon: <ShieldCheck size={14} />, label: 'Confidence scoring', desc: 'Source credibility weighted 0–100 so you know what to trust' },
+          { icon: <Zap size={14} />, label: 'Works on any stack', desc: 'Crypto APIs, auth libraries, dependency upgrades, deprecated patterns' },
         ].map(feature => (
           <div key={feature.label} className="p-3.5 rounded-xl border border-surface-3 bg-surface-1 text-left space-y-1.5 hover:border-surface-4 transition-colors">
-            <div className="flex items-center gap-2 text-accent-blue">
+            <div className="flex items-center gap-2 text-accent-red">
               {feature.icon}
               <span className="text-xs font-semibold text-gray-200">{feature.label}</span>
             </div>
@@ -185,7 +177,7 @@ function HeroContent() {
       </div>
 
       <p className="text-xs text-gray-600 max-w-xs">
-        Paste your code in the left panel, configure the migration target, and click{' '}
+        Paste your vulnerable or outdated code in the left panel and click{' '}
         <span className="text-gray-400">Generate Source-Backed Patch</span>
       </p>
     </div>

@@ -2,10 +2,10 @@ import type { Metadata } from 'next'
 import './globals.css'
 
 export const metadata: Metadata = {
-  title: 'PatchPilot — AI Migration Agent with Live Docs',
+  title: 'PatchPilot — Security Patch Agent',
   description:
-    'PatchPilot uses Exa to migrate stale code with evidence from current docs, changelogs, and real implementation examples.',
-  keywords: ['code migration', 'AI agent', 'Exa', 'SDK migration', 'developer tools'],
+    'Find vulnerable or deprecated code patterns and get a verified, source-backed fix — searched from live CVE databases, OWASP, and official security advisories.',
+  keywords: ['security', 'CVE', 'code migration', 'OWASP', 'password hashing', 'secure coding', 'developer tools'],
   openGraph: {
     title: 'PatchPilot',
     description: 'Your AI coding agent needs live docs.',
